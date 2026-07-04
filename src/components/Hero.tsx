@@ -315,7 +315,7 @@ export default function Hero() {
           </Stack>
 
           {/* Main Content - Grid Layout */}
-          <Grid container spacing={5} alignItems="center">
+          <Grid container spacing={1} alignItems="center">
             {/* Left Column */}
             <Grid item xs={12} md={7}>
               <Stack spacing={4}>
@@ -514,7 +514,6 @@ export default function Hero() {
                 >
                   <Stack
                     direction="row"
-                    spacing={1}
                     alignItems="center"
                     sx={{ flexWrap: "wrap", gap: 1 }}
                   >
@@ -635,7 +634,7 @@ export default function Hero() {
                         <Box component="span" sx={{ color: "#60A5FA" }}>React</Box>
                         <Box component="span" sx={{ color: "#D1D5DB" }}>,</Box>{" "}
                         <Box component="span" sx={{ color: "#60A5FA" }}>useState</Box>
-                        <Box component="span" sx={{ color: "#FBBF24" }}>{"}"}</Box>{" "}
+                        <Box component="span" sx={{ color: "#FBBF24" }}>{" }"}</Box>{" "}
                         <Box component="span" sx={{ color: "#8B5CF6" }}>from</Box>{" "}
                         <Box component="span" sx={{ color: "#34D399" }}>'react'</Box>
                       </Typography>
@@ -652,7 +651,7 @@ export default function Hero() {
                         <Box component="span" sx={{ color: "#60A5FA" }}>TypeScript</Box>
                         <Box component="span" sx={{ color: "#D1D5DB" }}>,</Box>{" "}
                         <Box component="span" sx={{ color: "#60A5FA" }}>NodeJS</Box>
-                        <Box component="span" sx={{ color: "#FBBF24" }}>{"}"}</Box>{" "}
+                        <Box component="span" sx={{ color: "#FBBF24" }}>{" }"}</Box>{" "}
                         <Box component="span" sx={{ color: "#8B5CF6" }}>from</Box>{" "}
                         <Box component="span" sx={{ color: "#34D399" }}>'@types'</Box>
                       </Typography>
