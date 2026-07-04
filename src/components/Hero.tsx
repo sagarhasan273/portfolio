@@ -12,9 +12,9 @@ import { useEffect, useState } from "react";
 
 const roles = [
   "Software Engineer",
-  "Backend Architect",
-  "System Designer",
   "Full-Stack Builder",
+  "React + Node.js Developer",
+  "System Designer",
 ];
 
 export default function Hero() {
@@ -56,7 +56,6 @@ export default function Hero() {
         justifyContent: "center",
         position: "relative",
         overflow: "hidden",
-        // bgcolor: "#050A14",
         "&::before": {
           content: '""',
           position: "absolute",
@@ -135,7 +134,7 @@ export default function Hero() {
             fontSize: "0.85rem",
           }}
         >
-          Sagar Hasan — Software Engineer (Full Stack)
+          Sagar Hasan — Full-Stack Software Engineer
         </Typography>
 
         {/* Typewriter headline */}
@@ -160,47 +159,51 @@ export default function Hero() {
           </Box>
         </Typography>
 
-      <Typography
-        sx={{
-          color: "#9CA3AF",
-          fontSize: "1.1rem",
-          maxWidth: 560,
-          mx: "auto",
-          mb: 5,
-          lineHeight: 1.7,
-        }}
-      >
-        <Box component="span" sx={{ color: "#60A5FA" }}>
-          Full-Stack Developer
-        </Box>{" "}
-        specializing in{" "}
-        <Box component="span" sx={{ color: "#60A5FA" }}>
-          React, TypeScript, and Node.js
-        </Box>
-        . Built three production applications from scratch — real-time
-        gaming lobby with 500+ users, WebRTC-based language platform, and
-        browser-based file processing toolkit.{" "}
-        <Box component="span" sx={{ color: "#60A5FA" }}>
-          3 years of experience
-        </Box>{" "}
-        and{" "}
-        <Box component="span" sx={{ color: "#60A5FA" }}>
-          1,200+ LeetCode problems solved
-        </Box>
-        .
-      </Typography>
+        <Typography
+          sx={{
+            color: "#9CA3AF",
+            fontSize: "1.1rem",
+            maxWidth: 620,
+            mx: "auto",
+            mb: 5,
+            lineHeight: 1.7,
+          }}
+        >
+          <Box component="span" sx={{ color: "#60A5FA", fontWeight: 600 }}>
+            Full-Stack Developer
+          </Box>{" "}
+          with nearly{" "}
+          <Box component="span" sx={{ color: "#60A5FA", fontWeight: 600 }}>
+            3 years of React
+          </Box>{" "}
+          and{" "}
+          <Box component="span" sx={{ color: "#60A5FA", fontWeight: 600 }}>
+            2 years of Node.js
+          </Box>{" "}
+          experience. Built production applications from scratch — real-time
+          gaming lobby with 500+ users, WebRTC-based language platform, and
+          browser-based file processing toolkit. Strong foundation in{" "}
+          <Box component="span" sx={{ color: "#60A5FA" }}>
+            TypeScript, MongoDB, and System Design
+          </Box>
+          .{" "}
+          <Box component="span" sx={{ color: "#60A5FA", fontWeight: 600 }}>
+            1,200+ LeetCode problems
+          </Box>{" "}
+          solved with 20+ badges earned.
+        </Typography>
 
-        {/* Stats row */}
+        {/* Stats row - Enhanced with better icons and styling */}
         <Stack
           direction="row"
-          sx={{ gap: 5, justifyContent: "center", flexWrap: "wrap", mb: 6 }}
+          sx={{ gap: { xs: 2, sm: 4 }, justifyContent: "center", flexWrap: "wrap", mb: 6 }}
         >
           {[
-            { v: "2+", l: "Years Experience" },
-            { v: "1500+", l: "DSA Problems Solved" },
-            { v: "20+", l: "LeetCode Badges" },
-            { v: "3+", l: "Production Apps" },
-            { v: "1", l: "NPM Package" },
+            { v: "3", l: "React Experience", sub: "Years" },
+            { v: "2", l: "Node.js Experience", sub: "Years" },
+            { v: "1200+", l: "DSA Problems", sub: "Solved" },
+            { v: "3", l: "Production Apps", sub: "Built" },
+            { v: "20+", l: "LeetCode Badges", sub: "Earned" },
           ].map((s) => (
             <Box
               key={s.l}
@@ -209,27 +212,40 @@ export default function Hero() {
                 flexDirection: "column",
                 alignItems: "center",
                 gap: 0.5,
+                minWidth: { xs: 60, sm: 80 },
               }}
             >
               <Typography
                 sx={{
-                  fontWeight: 700,
-                  fontSize: "1.6rem",
+                  fontWeight: 800,
+                  fontSize: { xs: "1.4rem", sm: "1.8rem" },
                   color: "#007AFF",
                   fontFamily: '"SF Pro Display", sans-serif',
+                  letterSpacing: "-0.02em",
                 }}
               >
                 {s.v}
               </Typography>
               <Typography
                 sx={{
-                  fontSize: "0.7rem",
+                  fontSize: { xs: "0.6rem", sm: "0.7rem" },
                   color: "#6B7280",
-                  letterSpacing: "0.1em",
+                  letterSpacing: "0.08em",
                   textTransform: "uppercase",
+                  fontWeight: 600,
                 }}
               >
                 {s.l}
+              </Typography>
+              <Typography
+                sx={{
+                  fontSize: { xs: "0.5rem", sm: "0.6rem" },
+                  color: "#4B5563",
+                  letterSpacing: "0.05em",
+                  textTransform: "uppercase",
+                }}
+              >
+                {s.sub}
               </Typography>
             </Box>
           ))}
@@ -254,11 +270,13 @@ export default function Hero() {
               borderRadius: "12px",
               fontSize: "0.9rem",
               letterSpacing: "0.02em",
+              boxShadow: "0 4px 16px rgba(0,122,255,0.3)",
               "&:hover": {
                 bgcolor: "#0066DD",
-                boxShadow: "0 0 24px rgba(0,122,255,0.4)",
+                boxShadow: "0 6px 28px rgba(0,122,255,0.5)",
+                transform: "translateY(-2px)",
               },
-              transition: "all 0.2s",
+              transition: "all 0.25s ease",
             }}
           >
             Hire Me
@@ -278,28 +296,48 @@ export default function Hero() {
               "&:hover": {
                 borderColor: "rgba(255,255,255,0.3)",
                 bgcolor: "rgba(255,255,255,0.04)",
+                transform: "translateY(-2px)",
               },
+              transition: "all 0.25s ease",
             }}
           >
             View Projects
           </Button>
+          <Button
+            href="#resume"
+            variant="text"
+            size="large"
+            sx={{
+              color: "#6B7280",
+              fontWeight: 500,
+              px: 2,
+              fontSize: "0.9rem",
+              "&:hover": {
+                color: "#D1D5DB",
+                bgcolor: "rgba(255,255,255,0.03)",
+              },
+              transition: "all 0.2s",
+            }}
+          >
+            Download Resume →
+          </Button>
         </Stack>
 
         {/* Socials */}
-        <Stack direction="row" spacing={1} sx={{ justifyContent: "center" }}>
+        <Stack direction="row" spacing={1.5} sx={{ justifyContent: "center" }}>
           {[
             {
-              icon: <GitHub />,
+              icon: <GitHub sx={{ fontSize: 22 }} />,
               href: "https://github.com/sagarhasan273",
               label: "GitHub",
             },
             {
-              icon: <LinkedIn />,
+              icon: <LinkedIn sx={{ fontSize: 22 }} />,
               href: "https://linkedin.com/in/sagar-hasan-677b5b1ba",
               label: "LinkedIn",
             },
             {
-              icon: <Mail />,
+              icon: <Mail sx={{ fontSize: 22 }} />,
               href: "mailto:sagarhasan273@gmail.com",
               label: "Email",
             },
@@ -314,19 +352,56 @@ export default function Hero() {
               sx={{
                 color: "#4B5563",
                 border: "1px solid rgba(255,255,255,0.07)",
-                borderRadius: "10px",
-                p: 1.2,
+                borderRadius: "12px",
+                p: 1.5,
                 "&:hover": {
                   color: "#007AFF",
                   borderColor: "rgba(0,122,255,0.4)",
                   bgcolor: "rgba(0,122,255,0.06)",
+                  transform: "translateY(-2px)",
                 },
-                transition: "all 0.2s",
+                transition: "all 0.2s ease",
               }}
             >
               {icon}
             </IconButton>
           ))}
+        </Stack>
+
+        {/* Tech stack chips */}
+        <Stack
+          direction="row"
+          spacing={1}
+          sx={{
+            justifyContent: "center",
+            flexWrap: "wrap",
+            mt: 4,
+            gap: 1,
+          }}
+        >
+          {["React", "Next.js", "TypeScript", "Node.js", "Express", "MongoDB", "Socket.io", "Docker"].map(
+            (tech) => (
+              <Chip
+                key={tech}
+                label={tech}
+                size="small"
+                sx={{
+                  bgcolor: "rgba(255,255,255,0.04)",
+                  color: "#6B7280",
+                  border: "1px solid rgba(255,255,255,0.06)",
+                  fontSize: "0.65rem",
+                  fontWeight: 500,
+                  letterSpacing: "0.02em",
+                  "&:hover": {
+                    bgcolor: "rgba(0,122,255,0.08)",
+                    borderColor: "rgba(0,122,255,0.2)",
+                    color: "#9CA3AF",
+                  },
+                  transition: "all 0.2s",
+                }}
+              />
+            )
+          )}
         </Stack>
       </Container>
 
