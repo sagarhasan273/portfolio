@@ -501,7 +501,7 @@ export default function Contact() {
                       </Typography>
                       <InputBase
                         fullWidth
-                        placeholder="John Doe"
+                        placeholder="Sagar Hasan"
                         value={form.name}
                         onChange={(e) => setForm({ ...form, name: e.target.value })}
                         sx={inputSx}

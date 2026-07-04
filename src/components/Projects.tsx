@@ -39,6 +39,7 @@ const projects = [
     image: val5th,
     technologies: [
       "TypeScript",
+      "React.js",
       "Node.js",
       "Express",
       "MongoDB",
