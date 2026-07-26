@@ -65,8 +65,8 @@ export default function Hero() {
 
   // Stats with LeetCode included
   const stats = [
-    { value: "3", label: "React Experience", sub: "Years", icon: <Code sx={{ fontSize: 16 }} /> },
-    { value: "2", label: "Node.js Experience", sub: "Years", icon: <TrendingUp sx={{ fontSize: 16 }} /> },
+    { value: "2+", label: "React Experience", sub: "Years", icon: <Code sx={{ fontSize: 16 }} /> },
+    { value: "2+", label: "Node.js Experience", sub: "Years", icon: <TrendingUp sx={{ fontSize: 16 }} /> },
     { value: "1200+", label: "LeetCode Problems", sub: "Solved · 22 Badges", icon: <SiLeetcode size={16} /> },
     { value: "3", label: "Production Apps", sub: "Built", icon: <Star sx={{ fontSize: 16 }} /> },
   ];
@@ -674,8 +674,9 @@ export default function Hero() {
                       <Box sx={{ pl: 2.5 }}>
                         {[
                           { key: "name", value: "Sagar Hasan", color: "#34D399" },
+                          {key: "email", value: 'sagarhasan273@gmail.com', color: "#34D399"},
                           { key: "role", value: "Full-Stack Engineer", color: "#34D399" },
-                          { key: "experience", value: "3 years", color: "#34D399" },
+                          { key: "experience", value: "2+ years", color: "#34D399" },
                           { key: "leetcode", value: "1200+ problems", color: "#34D399" },
                           { key: "badges", value: "22", color: "#34D399" },
                         ].map((item, idx) => (
