@@ -358,18 +358,18 @@ export default function About() {
                     Full-Stack Software Engineer
                   </Box>
                   {" "}with nearly{" "}
-                  <Box
+                  {/* <Box
                     component="span"
                     sx={{ color: "#F9FAFB", fontWeight: 600 }}
                   >
                     3 years of React
-                  </Box>{" "}
-                  and{" "}
+                  </Box>{" "} */}
+                  {/* and{" "} */}
                   <Box
                     component="span"
                     sx={{ color: "#F9FAFB", fontWeight: 600 }}
                   >
-                    2 years of Node.js
+                    2+ years of Node.js/React.js
                   </Box>{" "}
                   experience. I specialize in building scalable web applications
                   with a full-stack approach — turning complex problems into
