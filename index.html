@@ -2,14 +2,50 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="src/assets/images/sagarhasan_leetcode_light.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sagar Hasan | Portfolio </title>
-    <meta name="description" content="Personal portfolio of a professional web developer specializing in creating exceptional digital experiences.">
-    
+    <title>Sagar Hasan · Full-Stack Software Engineer (TypeScript, Node.js, React, AI)</title>
+    <meta name="description" content="Sagar Hasan is a full-stack software engineer in Dhaka with 3 years of TypeScript, Node.js, React and SQL experience across marketplace platforms, real-time apps and LLM-powered features." />
+    <meta name="author" content="Sagar Hasan" />
+    <meta name="theme-color" content="#f3f0e8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Sagar Hasan · Full-Stack Software Engineer" />
+    <meta property="og:description" content="Marketplace software from spec to production. TypeScript, Node.js, React, SQL and LLM integration." />
+    <meta name="twitter:card" content="summary" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    />
+
+    <script>
+      // Apply the saved or system theme before first paint to avoid a flash.
+      (function () {
+        try {
+          var t = localStorage.getItem("theme");
+          if (t !== "light" && t !== "dark") t = matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light";
+          document.documentElement.dataset.theme = t;
+        } catch (e) {}
+      })();
+    </script>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Sagar Hasan",
+        "jobTitle": "Full-Stack Software Engineer",
+        "address": { "@type": "PostalAddress", "addressLocality": "Dhaka", "addressCountry": "BD" },
+        "alumniOf": "Daffodil International University",
+        "sameAs": ["https://github.com/sagarhasan273", "https://www.linkedin.com/in/sagar-hasan-677b5b1ba"]
+      }
+    </script>
   </head>
   <body>
+    <noscript>Sagar Hasan, Full-Stack Software Engineer. Email: sagarhasan273@gmail.com</noscript>
     <div id="root"></div>
-    <script type="module" src="src/main.tsx"></script>
+    <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

@@ -7,16 +7,19 @@
     "dev": "vite",
     "start": "vite",
     "build": "tsc && vite build",
-    "lint": "eslint \"..//**/*.{js,jsx,ts,tsx}\"",
-    "lint:fix": "eslint --fix \"..//**/*.{js,jsx,ts,tsx}\"",
-    "fm:check": "prettier --check \"..//**/*.{js,jsx,ts,tsx}\"",
-    "fm:fix": "prettier --write \"..//**/*.{js,jsx,ts,tsx}\"",
+    "lint": "eslint \"src/**/*.{ts,tsx}\"",
+    "lint:fix": "eslint --fix \"src/**/*.{ts,tsx}\"",
+    "fm:check": "prettier --check \"src/**/*.{ts,tsx,css}\"",
+    "fm:fix": "prettier --write \"src/**/*.{ts,tsx,css}\"",
     "rm:all": "rm -rf node_modules .next out dist build",
     "re:start": "yarn rm:all && yarn install && yarn dev",
     "re:build": "yarn rm:all && yarn install && yarn build",
     "re:build-npm": "npm run rm:all && npm install && npm run build",
     "check:vercel": "npx tsc --noEmit && npm run build",
-    "dev:host": "vite --host"
+    "dev:host": "vite --host",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview"
   },
   "engines": {
     "node": "20.x"
@@ -52,6 +55,7 @@
     "typescript-eslint": "^8.3.0",
     "vite": "^5.4.2",
     "vite-plugin-checker": "^0.7.2",
-    "vite-tsconfig-paths": "^6.1.1"
+    "vite-tsconfig-paths": "^6.1.1",
+    "vitest": "^2.1.9"
   }
 }

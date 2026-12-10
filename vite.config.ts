@@ -1,33 +1,24 @@
+/// <reference types="vitest" />
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react-swc";
 import checker from "vite-plugin-checker";
 import path from "path";
 import tsconfigPaths from "vite-tsconfig-paths";
 
-export default defineConfig({
+export default defineConfig(({ mode }) => ({
   plugins: [
     react(),
     tsconfigPaths(),
-    checker({
-      typescript: true,
-      // eslint: {  // 👈 Comment this out temporarily
-      //   lintCommand: 'eslint "./src/**/*.{ts,tsx}"',
-      // },
-    }),
+    // Type-check in dev and build, not while running tests.
+    mode !== "test" && checker({ typescript: true }),
   ],
   resolve: {
     alias: {
-      '@': path.resolve(__dirname, './src'),
+      "@": path.resolve(__dirname, "./src"),
     },
   },
-  server: {
-    port: 8081,
-    host: true,
-  },
-  preview: {
-    port: 8081,
-    host: true,
-  },
+  server: { port: 8081, host: true },
+  preview: { port: 8081, host: true },
   build: {
     outDir: "dist",
     sourcemap: false,
@@ -36,12 +27,12 @@ export default defineConfig({
       output: {
         manualChunks: {
           vendor: ["react", "react-dom"],
-          mui: ["@mui/material", "@mui/icons-material"],
         },
       },
     },
   },
-  optimizeDeps: {
-    include: ["react", "react-dom", "@emotion/react", "@emotion/styled"],
+  test: {
+    include: ["src/**/*.test.ts"],
+    environment: "node",
   },
-});
+}));
